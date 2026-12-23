@@ -1,6 +1,6 @@
 # Unitree Go2 Air LiDAR – live viewer, recorder and room reconstruction
 
-View and record the front camera and LiDAR of a **Unitree Go2 Air robot dog** from your laptop over Wi-Fi, then turn a recording into a 3D model of the room. It only receives data and **sends no motion commands**.
+View and record the front camera and LiDAR of a **Unitree Go2 Air robot dog** from your laptop over Wi-Fi, then turn a recording into a 3D model of the room. It only receives data and **sends no motion commands**: you steer the dog with the Unitree remote controller while the laptop records.
 
 ![Room model built from one walk of the Go2 Air: 5 cm voxels, coloured by height](docs/room_voxels.gif)
 
