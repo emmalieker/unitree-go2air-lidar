@@ -1,0 +1,23 @@
+# recordings and models show real rooms, never published
+lidar_logs/
+room_models/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# original screen recordings (the README uses the GIFs in docs/)
+*.mov
+*.MOV
+Mesh_reconstruction.png
+
+# dev-only helper scripts, never published
+Misc/
+
+# backups live in ARCHIVE/, never published
+ARCHIVE/
+*.bak
+*_backup.*
+*_before_*

@@ -1,0 +1,5 @@
+unitree_webrtc_connect
+opencv-python
+numpy
+# optional, only for the smooth mesh and the 3D window of room_reconstruct.py:
+# open3d

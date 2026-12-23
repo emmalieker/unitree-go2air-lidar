@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "unitree-go2air-lidar: camera and LiDAR viewer, recorder and room reconstruction for the Unitree Go2 Air over Wi-Fi"
+type: software
+authors:
+  - family-names: "Lieker"
+    given-names: "Emma L. D."
+version: 1.6.0
+date-released: 2026-12-23
+license: MIT
+keywords:
+  - unitree
+  - go2
+  - robot dog
+  - lidar
+  - point cloud
+  - 3d reconstruction
+  - webrtc
+repository-code: "https://github.com/emmalieker/unitree-go2air-lidar"
