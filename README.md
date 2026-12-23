@@ -36,9 +36,18 @@ python camera_lidar_viewer.py
 
 Put the robot and the laptop on the same Wi-Fi network and **close the Unitree app**, because the robot accepts only one WebRTC client at a time. The script finds the robot automatically; if that fails, set `ROBOT_IP`. Walk the dog around with its own remote while recording. In either window, `q` quits and `s` saves a snapshot of the current LiDAR frame. The LiDAR stays on when the script ends.
 
-![Live top-down LiDAR view while the dog walks: the dog is in the centre, its front is up, rings are 1 m apart](docs/live_topdown.gif)
-
-*Top-down view, redrawn from a recorded walk at about 5× real speed. The Go2 in the centre is a to-scale render from its MuJoCo model, and the arrow points to its front. Rings are 1 m apart, colour is height. The live window shows the dog as a plain white rectangle.*
+<table>
+<tr>
+<td width="50%"><img src="docs/live_topdown.gif" width="400" alt="Live top-down LiDAR view while the dog walks: the dog is in the centre, its front is up, rings are 1 m apart"></td>
+<td width="50%" valign="top">
+<b>Live top-down LiDAR view</b><br><br>
+Redrawn from a recorded walk, at about 5× real speed.<br><br>
+<b>Centre:</b> the Go2, a to-scale render from its MuJoCo model. The arrow points to its front. The live window shows the dog as a plain white rectangle.<br><br>
+<b>Rings:</b> 1 m apart.<br><br>
+<b>Colour:</b> height.
+</td>
+</tr>
+</table>
 
 Each run is saved in `lidar_logs/<date_time>/`:
 
