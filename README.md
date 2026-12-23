@@ -38,7 +38,7 @@ Put the robot and the laptop on the same Wi-Fi network and **close the Unitree a
 
 ![Live top-down LiDAR view while the dog walks: the dog is in the centre, its front is up, rings are 1 m apart](docs/live_topdown.gif)
 
-*Top-down view, redrawn from a recorded walk. The dog's front is up, rings are 1 m apart, colour is height.*
+*Top-down view, redrawn from a recorded walk at about 5× real speed. The Go2 in the centre is a to-scale render from its MuJoCo model, and the arrow points to its front. Rings are 1 m apart, colour is height. The live window shows the dog as a plain white rectangle.*
 
 Each run is saved in `lidar_logs/<date_time>/`:
 
